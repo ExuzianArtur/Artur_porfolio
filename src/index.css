@@ -1,0 +1,115 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Artur Rafaelovich Portfolio Design System */
+@layer base {
+  :root {
+    /* Core Portfolio Colors */
+    --portfolio-red: 0 100% 50%;
+    --portfolio-black: 0 0% 0%;
+    --portfolio-white: 0 0% 100%;
+    --portfolio-dark-bg: 0 0% 6%;
+    --portfolio-glass: 0 0% 100% / 0.05;
+    --portfolio-glass-border: 0 100% 50% / 0.3;
+    
+    /* Design System Colors */
+    --background: var(--portfolio-black);
+    --foreground: var(--portfolio-white);
+    
+    --card: var(--portfolio-glass);
+    --card-foreground: var(--portfolio-white);
+    
+    --primary: var(--portfolio-red);
+    --primary-foreground: var(--portfolio-white);
+    
+    --secondary: 0 0% 96%;
+    --secondary-foreground: var(--portfolio-black);
+    
+    --accent: var(--portfolio-red);
+    --accent-foreground: var(--portfolio-white);
+    
+    --muted: 0 0% 10%;
+    --muted-foreground: 0 0% 65%;
+    
+    --border: 0 100% 50% / 0.2;
+    --input: 0 0% 10%;
+    --ring: var(--portfolio-red);
+    
+    --radius: 0.75rem;
+    
+    /* Portfolio Specific Variables */
+    --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    --shadow-red: 0 0 20px hsl(var(--portfolio-red) / 0.5);
+    --shadow-glow: 0 20px 40px hsl(var(--portfolio-red) / 0.3);
+    --gradient-red: linear-gradient(45deg, hsl(var(--portfolio-red)), hsl(var(--portfolio-white)));
+    --gradient-dark: radial-gradient(ellipse at center, hsl(0 0% 10%) 0%, hsl(var(--portfolio-black)) 70%);
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}
+
+
+
+@keyframes fade-in-up {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fade-in-up {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-in-up {
+  animation: fade-in-up 0.8s ease-out forwards;
+}
+
+@keyframes float-gentle {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-8px);
+  }
+}
+
+.animate-float-gentle {
+  animation: float-gentle 4s ease-in-out infinite;
+}
+
+@keyframes blink {
+  50% {
+    opacity: 0;
+  }
+}
+
+.animate-blink {
+  animation: blink 0.7s step-end infinite;
+  margin-left: 2px;
+}
+
+
+.perspective-1000 {
+  perspective: 1000px;
+}
